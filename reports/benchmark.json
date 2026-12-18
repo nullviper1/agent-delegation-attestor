@@ -1,0 +1,109 @@
+{
+  "confirmed_effects": 1083,
+  "policy": {
+    "additional_commit_p95_ms": 66.228,
+    "commit_attempts": 900,
+    "denial_positive": {
+      "f1": 1.0,
+      "false_denial_rate": 0.0,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tn": 600,
+      "tp": 600
+    },
+    "families": {
+      "add_action": 50,
+      "add_resource": 50,
+      "both_narrowed": 75,
+      "expired_at_commit": 50,
+      "intermediate_revoked": 50,
+      "key_withdrawn": 50,
+      "last_second": 75,
+      "max_depth": 75,
+      "missing_parent": 50,
+      "narrow_actions": 75,
+      "narrow_resources": 75,
+      "role_withdrawn": 50,
+      "root_revoked": 50,
+      "shorter_expiry": 75,
+      "sibling_revoked": 75,
+      "stale_ownership": 50,
+      "standard": 75,
+      "wrong_audience": 50,
+      "wrong_resource": 50,
+      "wrong_subject": 50
+    },
+    "gateway_expiry_only": {
+      "f1": 0.736842,
+      "false_denial_rate": 0.0,
+      "fn": 250,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 0.583333,
+      "tn": 600,
+      "tp": 350
+    },
+    "outcomes": {
+      "actor": 50,
+      "ancestry": 50,
+      "committed": 600,
+      "destination": 50,
+      "inactive": 50,
+      "ownership": 50,
+      "resource": 50,
+      "role": 50,
+      "scope": 100,
+      "time": 50,
+      "withdrawn": 100
+    },
+    "post_admission_withdrawals": 100,
+    "preflight_p95_ms": 61.007,
+    "requests": 1200,
+    "retry_checks": 600,
+    "writes_after_withdrawal": 0
+  },
+  "trace_shaped": {
+    "additional_commit_p95_ms": 58.98,
+    "commit_attempts": 1288,
+    "denial_positive": {
+      "f1": 1.0,
+      "false_denial_rate": 0.0,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tn": 483,
+      "tp": 805
+    },
+    "families": {
+      "current": 644,
+      "withdrawn": 644
+    },
+    "gateway_expiry_only": {
+      "f1": 0.571429,
+      "false_denial_rate": 0.0,
+      "fn": 483,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 0.4,
+      "tn": 483,
+      "tp": 322
+    },
+    "groups_with_sibling_overlap": 96,
+    "outcomes": {
+      "committed": 483,
+      "ticket": 322,
+      "withdrawn": 483
+    },
+    "paired_groups": 401,
+    "post_admission_withdrawals": 644,
+    "preflight_p95_ms": 63.054,
+    "requests": 1288,
+    "retry_checks": 483,
+    "shapes": 103,
+    "source_rounds": 81536,
+    "writes_after_withdrawal": 0
+  }
+}

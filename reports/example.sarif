@@ -1,0 +1,74 @@
+{
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "Agent Delegation Attestor",
+          "rules": [
+            {
+              "id": "R1",
+              "shortDescription": {
+                "text": "Signature, role or actor binding"
+              }
+            },
+            {
+              "id": "R2",
+              "shortDescription": {
+                "text": "Delegation ancestry and strict attenuation"
+              }
+            },
+            {
+              "id": "R3",
+              "shortDescription": {
+                "text": "Destination, ownership or effect outside current scope"
+              }
+            },
+            {
+              "id": "R4",
+              "shortDescription": {
+                "text": "Withdrawal, expiry or replay"
+              }
+            },
+            {
+              "id": "R5",
+              "shortDescription": {
+                "text": "Missing state or incomplete evidence"
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "R4",
+          "level": "warning",
+          "message": {
+            "text": "Event 3 refused by dispatch policy (withdrawn)."
+          },
+          "properties": {
+            "reason": "withdrawn",
+            "risk": 20,
+            "rules": [
+              "R4"
+            ]
+          }
+        },
+        {
+          "ruleId": "R5",
+          "level": "warning",
+          "message": {
+            "text": "Event 4 refused by dispatch policy (missing_effect)."
+          },
+          "properties": {
+            "reason": "missing_effect",
+            "risk": 30,
+            "rules": [
+              "R5"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

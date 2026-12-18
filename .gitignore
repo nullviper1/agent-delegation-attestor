@@ -1,0 +1,15 @@
+.venv/
+*.db*
+*.sqlite*
+*.key
+*.pem
+*.pub
+.env
+__pycache__/
+*.py[cod]
+.*_cache/
+.coverage*
+dist/
+build/
+state/
+*.egg-info/

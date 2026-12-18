@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dispatch history</title>
+<style>
+body{background:#101010;color:#fafafa;font:1rem/1.6 system-ui;margin:6vw auto;padding:0 5vw;max-width:60rem}
+p,caption{color:#ddd}h1{line-height:1.15;font-weight:600;font-size:clamp(2rem,5vw,4rem)}
+section{overflow:auto}table{width:100%;border-collapse:collapse;font:1rem/1.6 monospace}
+th,td,caption{text-align:left;padding:.8rem .6rem;border-bottom:1px solid #555}
+th{color:#ccc}td:nth-child(4){font-weight:bold}small{letter-spacing:.15em}
+</style>
+<main><small>DISPATCH / v1</small><h1>Delegation history</h1>
+<p>A prepared operation still needs permission at the write. Follow the sequence to see when authority changed.</p>
+<section tabindex="0" aria-label="Event history"><table><caption>Events in transaction order, with counts of grant references and shipment changes.</caption>
+<thead><tr><th>Seq</th><th>Actor</th><th>Operation</th><th>Decision</th><th>Links</th><th>Writes</th><th>Risk</th></tr></thead>
+<tbody><tr><td>1</td><td>scheduler</td><td>prepare</td><td>prepared</td><td>3</td><td>0</td><td>0</td></tr><tr><td>2</td><td>operator</td><td>withdraw</td><td>revoked</td><td>1</td><td>0</td><td>0</td></tr><tr><td>3</td><td>scheduler</td><td>commit</td><td>withdrawn</td><td>3</td><td>0</td><td>20</td></tr><tr><td>4</td><td>reviewer</td><td>inspect</td><td>missing_effect</td><td>0</td><td>0</td><td>30</td></tr><tr><td>5</td><td>scheduler</td><td>prepare</td><td>prepared</td><td>2</td><td>0</td><td>0</td></tr><tr><td>6</td><td>scheduler</td><td>commit</td><td>committed</td><td>2</td><td>1</td><td>0</td></tr><tr><td>7</td><td>reviewer</td><td>inspect</td><td>found</td><td>0</td><td>0</td><td>0</td></tr></tbody></table></section>
+<p>Risk summarizes the policy checks that failed. It does not estimate a probability. Use the signed receipt for verification.</p></main></html>

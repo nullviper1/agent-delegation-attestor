@@ -1,0 +1,2020 @@
+{
+  "changes": "Filtered, split by contributor, capped, bucketed and aggregated",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "sha256": "9d265eae69a31cae203848bea936f018148eed7ca8bf56050c5abe96da0b4e6b",
+  "source": "TraceLab v0.0.1, SyFI Lab, University of Washington",
+  "splits": {
+    "holdout": {
+      "clipped_gaps": 106,
+      "clock_restarts": 0,
+      "excluded": {
+        "missing_result": 30,
+        "no_tools": 9034,
+        "repeated_call": 3573
+      },
+      "observations": 81536,
+      "retained_tools": 112520,
+      "rounds": 94173,
+      "sessions": 558,
+      "shapes": [
+        {
+          "count": 2343,
+          "depth": 1,
+          "fanout": 1,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 25,
+          "depth": 1,
+          "fanout": 2,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 711,
+          "depth": 1,
+          "fanout": 2,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 11,
+          "depth": 1,
+          "fanout": 3,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 1146,
+          "depth": 1,
+          "fanout": 3,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 1,
+          "depth": 1,
+          "fanout": 4,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 983,
+          "depth": 1,
+          "fanout": 4,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 2,
+          "depth": 2,
+          "fanout": 1,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 1,
+          "depth": 2,
+          "fanout": 1,
+          "gap_ms": 100,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 33,
+          "depth": 2,
+          "fanout": 1,
+          "gap_ms": 1000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 757,
+          "depth": 2,
+          "fanout": 1,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 996,
+          "depth": 2,
+          "fanout": 1,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 521,
+          "depth": 2,
+          "fanout": 1,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 70,
+          "depth": 2,
+          "fanout": 1,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 1,
+          "depth": 2,
+          "fanout": 2,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 2,
+          "depth": 2,
+          "fanout": 2,
+          "gap_ms": 1000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 10,
+          "depth": 2,
+          "fanout": 2,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 52,
+          "depth": 2,
+          "fanout": 2,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 11,
+          "depth": 2,
+          "fanout": 2,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 279,
+          "depth": 2,
+          "fanout": 2,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 1,
+          "depth": 2,
+          "fanout": 2,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 50,
+          "depth": 2,
+          "fanout": 2,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 1,
+          "depth": 2,
+          "fanout": 2,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 11,
+          "depth": 2,
+          "fanout": 2,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 1,
+          "depth": 2,
+          "fanout": 3,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 1,
+          "depth": 2,
+          "fanout": 3,
+          "gap_ms": 100,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 2,
+          "depth": 2,
+          "fanout": 3,
+          "gap_ms": 1000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 4,
+          "depth": 2,
+          "fanout": 3,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 35,
+          "depth": 2,
+          "fanout": 3,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 1,
+          "depth": 2,
+          "fanout": 3,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 510,
+          "depth": 2,
+          "fanout": 3,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 2,
+          "depth": 2,
+          "fanout": 3,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 89,
+          "depth": 2,
+          "fanout": 3,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 1,
+          "depth": 2,
+          "fanout": 3,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 19,
+          "depth": 2,
+          "fanout": 3,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 2,
+          "depth": 2,
+          "fanout": 4,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 8,
+          "depth": 2,
+          "fanout": 4,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 545,
+          "depth": 2,
+          "fanout": 4,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 66,
+          "depth": 2,
+          "fanout": 4,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 53,
+          "depth": 2,
+          "fanout": 4,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 5,
+          "depth": 3,
+          "fanout": 1,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 39,
+          "depth": 3,
+          "fanout": 1,
+          "gap_ms": 1000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 864,
+          "depth": 3,
+          "fanout": 1,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 1122,
+          "depth": 3,
+          "fanout": 1,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 538,
+          "depth": 3,
+          "fanout": 1,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 48,
+          "depth": 3,
+          "fanout": 1,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 2,
+          "depth": 3,
+          "fanout": 2,
+          "gap_ms": 1000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 7,
+          "depth": 3,
+          "fanout": 2,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 53,
+          "depth": 3,
+          "fanout": 2,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 7,
+          "depth": 3,
+          "fanout": 2,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 207,
+          "depth": 3,
+          "fanout": 2,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 4,
+          "depth": 3,
+          "fanout": 2,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 41,
+          "depth": 3,
+          "fanout": 2,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 1,
+          "depth": 3,
+          "fanout": 2,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 5,
+          "depth": 3,
+          "fanout": 2,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 2,
+          "depth": 3,
+          "fanout": 3,
+          "gap_ms": 1000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 2,
+          "depth": 3,
+          "fanout": 3,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 31,
+          "depth": 3,
+          "fanout": 3,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 1,
+          "depth": 3,
+          "fanout": 3,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 312,
+          "depth": 3,
+          "fanout": 3,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 40,
+          "depth": 3,
+          "fanout": 3,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 2,
+          "depth": 3,
+          "fanout": 3,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 2,
+          "depth": 3,
+          "fanout": 4,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 14,
+          "depth": 3,
+          "fanout": 4,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 364,
+          "depth": 3,
+          "fanout": 4,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 33,
+          "depth": 3,
+          "fanout": 4,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 5,
+          "depth": 3,
+          "fanout": 4,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 18,
+          "depth": 4,
+          "fanout": 1,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 9,
+          "depth": 4,
+          "fanout": 1,
+          "gap_ms": 100,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 672,
+          "depth": 4,
+          "fanout": 1,
+          "gap_ms": 1000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 20293,
+          "depth": 4,
+          "fanout": 1,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 24044,
+          "depth": 4,
+          "fanout": 1,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 10641,
+          "depth": 4,
+          "fanout": 1,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 2356,
+          "depth": 4,
+          "fanout": 1,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 2,
+          "depth": 4,
+          "fanout": 2,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 11,
+          "depth": 4,
+          "fanout": 2,
+          "gap_ms": 1000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 32,
+          "depth": 4,
+          "fanout": 2,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 926,
+          "depth": 4,
+          "fanout": 2,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 36,
+          "depth": 4,
+          "fanout": 2,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 2936,
+          "depth": 4,
+          "fanout": 2,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 31,
+          "depth": 4,
+          "fanout": 2,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 915,
+          "depth": 4,
+          "fanout": 2,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 7,
+          "depth": 4,
+          "fanout": 2,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 147,
+          "depth": 4,
+          "fanout": 2,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 2,
+          "depth": 4,
+          "fanout": 3,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 18,
+          "depth": 4,
+          "fanout": 3,
+          "gap_ms": 1000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 15,
+          "depth": 4,
+          "fanout": 3,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 178,
+          "depth": 4,
+          "fanout": 3,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 10,
+          "depth": 4,
+          "fanout": 3,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 2440,
+          "depth": 4,
+          "fanout": 3,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 3,
+          "depth": 4,
+          "fanout": 3,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 807,
+          "depth": 4,
+          "fanout": 3,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 2,
+          "depth": 4,
+          "fanout": 3,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 120,
+          "depth": 4,
+          "fanout": 3,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 1,
+          "depth": 4,
+          "fanout": 4,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 22,
+          "depth": 4,
+          "fanout": 4,
+          "gap_ms": 1000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 2,
+          "depth": 4,
+          "fanout": 4,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 44,
+          "depth": 4,
+          "fanout": 4,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 6,
+          "depth": 4,
+          "fanout": 4,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 1110,
+          "depth": 4,
+          "fanout": 4,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 3,
+          "depth": 4,
+          "fanout": 4,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 463,
+          "depth": 4,
+          "fanout": 4,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 106,
+          "depth": 4,
+          "fanout": 4,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": true
+        }
+      ],
+      "tools": 116552,
+      "users": 9
+    },
+    "train": {
+      "clipped_gaps": 2124,
+      "clock_restarts": 1,
+      "excluded": {
+        "ambiguous_round": 954,
+        "missing_result": 480,
+        "no_tools": 28332,
+        "repeated_call": 9007
+      },
+      "observations": 224215,
+      "retained_tools": 304429,
+      "rounds": 262988,
+      "sessions": 3707,
+      "shapes": [
+        {
+          "count": 10554,
+          "depth": 1,
+          "fanout": 1,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 487,
+          "depth": 1,
+          "fanout": 2,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 1612,
+          "depth": 1,
+          "fanout": 2,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 183,
+          "depth": 1,
+          "fanout": 3,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 2280,
+          "depth": 1,
+          "fanout": 3,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 135,
+          "depth": 1,
+          "fanout": 4,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 940,
+          "depth": 1,
+          "fanout": 4,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 6,
+          "depth": 2,
+          "fanout": 1,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 7,
+          "depth": 2,
+          "fanout": 1,
+          "gap_ms": 100,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 5,
+          "depth": 2,
+          "fanout": 1,
+          "gap_ms": 1000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 2816,
+          "depth": 2,
+          "fanout": 1,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 3695,
+          "depth": 2,
+          "fanout": 1,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 2294,
+          "depth": 2,
+          "fanout": 1,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 704,
+          "depth": 2,
+          "fanout": 1,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 2,
+          "depth": 2,
+          "fanout": 2,
+          "gap_ms": 100,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 1,
+          "depth": 2,
+          "fanout": 2,
+          "gap_ms": 1000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 182,
+          "depth": 2,
+          "fanout": 2,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 239,
+          "depth": 2,
+          "fanout": 2,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 120,
+          "depth": 2,
+          "fanout": 2,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 535,
+          "depth": 2,
+          "fanout": 2,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 36,
+          "depth": 2,
+          "fanout": 2,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 213,
+          "depth": 2,
+          "fanout": 2,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 30,
+          "depth": 2,
+          "fanout": 2,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 150,
+          "depth": 2,
+          "fanout": 2,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 11,
+          "depth": 2,
+          "fanout": 3,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 3,
+          "depth": 2,
+          "fanout": 3,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 8,
+          "depth": 2,
+          "fanout": 3,
+          "gap_ms": 100,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 100,
+          "depth": 2,
+          "fanout": 3,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 148,
+          "depth": 2,
+          "fanout": 3,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 39,
+          "depth": 2,
+          "fanout": 3,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 825,
+          "depth": 2,
+          "fanout": 3,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 10,
+          "depth": 2,
+          "fanout": 3,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 307,
+          "depth": 2,
+          "fanout": 3,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 12,
+          "depth": 2,
+          "fanout": 3,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 58,
+          "depth": 2,
+          "fanout": 3,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 6,
+          "depth": 2,
+          "fanout": 4,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 3,
+          "depth": 2,
+          "fanout": 4,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 12,
+          "depth": 2,
+          "fanout": 4,
+          "gap_ms": 100,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 79,
+          "depth": 2,
+          "fanout": 4,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 112,
+          "depth": 2,
+          "fanout": 4,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 33,
+          "depth": 2,
+          "fanout": 4,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 541,
+          "depth": 2,
+          "fanout": 4,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 15,
+          "depth": 2,
+          "fanout": 4,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 170,
+          "depth": 2,
+          "fanout": 4,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 6,
+          "depth": 2,
+          "fanout": 4,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 34,
+          "depth": 2,
+          "fanout": 4,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 6,
+          "depth": 3,
+          "fanout": 1,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 9,
+          "depth": 3,
+          "fanout": 1,
+          "gap_ms": 100,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 1,
+          "depth": 3,
+          "fanout": 1,
+          "gap_ms": 500,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 15,
+          "depth": 3,
+          "fanout": 1,
+          "gap_ms": 1000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 2548,
+          "depth": 3,
+          "fanout": 1,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 1,
+          "depth": 3,
+          "fanout": 1,
+          "gap_ms": 5000,
+          "overlap": true,
+          "sibling_overlap": false
+        },
+        {
+          "count": 3221,
+          "depth": 3,
+          "fanout": 1,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 1968,
+          "depth": 3,
+          "fanout": 1,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 671,
+          "depth": 3,
+          "fanout": 1,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 3,
+          "depth": 3,
+          "fanout": 2,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 9,
+          "depth": 3,
+          "fanout": 2,
+          "gap_ms": 100,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 3,
+          "depth": 3,
+          "fanout": 2,
+          "gap_ms": 1000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 179,
+          "depth": 3,
+          "fanout": 2,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 175,
+          "depth": 3,
+          "fanout": 2,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 99,
+          "depth": 3,
+          "fanout": 2,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 461,
+          "depth": 3,
+          "fanout": 2,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 35,
+          "depth": 3,
+          "fanout": 2,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 195,
+          "depth": 3,
+          "fanout": 2,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 23,
+          "depth": 3,
+          "fanout": 2,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 64,
+          "depth": 3,
+          "fanout": 2,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 3,
+          "depth": 3,
+          "fanout": 3,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 1,
+          "depth": 3,
+          "fanout": 3,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 9,
+          "depth": 3,
+          "fanout": 3,
+          "gap_ms": 100,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 1,
+          "depth": 3,
+          "fanout": 3,
+          "gap_ms": 100,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 83,
+          "depth": 3,
+          "fanout": 3,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 125,
+          "depth": 3,
+          "fanout": 3,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 35,
+          "depth": 3,
+          "fanout": 3,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 610,
+          "depth": 3,
+          "fanout": 3,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 9,
+          "depth": 3,
+          "fanout": 3,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 207,
+          "depth": 3,
+          "fanout": 3,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 12,
+          "depth": 3,
+          "fanout": 3,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 35,
+          "depth": 3,
+          "fanout": 3,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 2,
+          "depth": 3,
+          "fanout": 4,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 1,
+          "depth": 3,
+          "fanout": 4,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 6,
+          "depth": 3,
+          "fanout": 4,
+          "gap_ms": 100,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 2,
+          "depth": 3,
+          "fanout": 4,
+          "gap_ms": 100,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 60,
+          "depth": 3,
+          "fanout": 4,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 54,
+          "depth": 3,
+          "fanout": 4,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 24,
+          "depth": 3,
+          "fanout": 4,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 415,
+          "depth": 3,
+          "fanout": 4,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 13,
+          "depth": 3,
+          "fanout": 4,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 171,
+          "depth": 3,
+          "fanout": 4,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 3,
+          "depth": 3,
+          "fanout": 4,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 31,
+          "depth": 3,
+          "fanout": 4,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 1497,
+          "depth": 4,
+          "fanout": 1,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 421,
+          "depth": 4,
+          "fanout": 1,
+          "gap_ms": 100,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 3,
+          "depth": 4,
+          "fanout": 1,
+          "gap_ms": 500,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 3,
+          "depth": 4,
+          "fanout": 1,
+          "gap_ms": 500,
+          "overlap": true,
+          "sibling_overlap": false
+        },
+        {
+          "count": 204,
+          "depth": 4,
+          "fanout": 1,
+          "gap_ms": 1000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 49460,
+          "depth": 4,
+          "fanout": 1,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 19,
+          "depth": 4,
+          "fanout": 1,
+          "gap_ms": 5000,
+          "overlap": true,
+          "sibling_overlap": false
+        },
+        {
+          "count": 63902,
+          "depth": 4,
+          "fanout": 1,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 24,
+          "depth": 4,
+          "fanout": 1,
+          "gap_ms": 15000,
+          "overlap": true,
+          "sibling_overlap": false
+        },
+        {
+          "count": 27866,
+          "depth": 4,
+          "fanout": 1,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 31,
+          "depth": 4,
+          "fanout": 1,
+          "gap_ms": 60000,
+          "overlap": true,
+          "sibling_overlap": false
+        },
+        {
+          "count": 9561,
+          "depth": 4,
+          "fanout": 1,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 3,
+          "depth": 4,
+          "fanout": 1,
+          "gap_ms": 300000,
+          "overlap": true,
+          "sibling_overlap": false
+        },
+        {
+          "count": 237,
+          "depth": 4,
+          "fanout": 2,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 24,
+          "depth": 4,
+          "fanout": 2,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 96,
+          "depth": 4,
+          "fanout": 2,
+          "gap_ms": 100,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 2,
+          "depth": 4,
+          "fanout": 2,
+          "gap_ms": 100,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 12,
+          "depth": 4,
+          "fanout": 2,
+          "gap_ms": 1000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 1165,
+          "depth": 4,
+          "fanout": 2,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 2093,
+          "depth": 4,
+          "fanout": 2,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 656,
+          "depth": 4,
+          "fanout": 2,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 5341,
+          "depth": 4,
+          "fanout": 2,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 1,
+          "depth": 4,
+          "fanout": 2,
+          "gap_ms": 15000,
+          "overlap": true,
+          "sibling_overlap": true
+        },
+        {
+          "count": 252,
+          "depth": 4,
+          "fanout": 2,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 1942,
+          "depth": 4,
+          "fanout": 2,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 117,
+          "depth": 4,
+          "fanout": 2,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 648,
+          "depth": 4,
+          "fanout": 2,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 260,
+          "depth": 4,
+          "fanout": 3,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 55,
+          "depth": 4,
+          "fanout": 3,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 161,
+          "depth": 4,
+          "fanout": 3,
+          "gap_ms": 100,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 3,
+          "depth": 4,
+          "fanout": 3,
+          "gap_ms": 100,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 10,
+          "depth": 4,
+          "fanout": 3,
+          "gap_ms": 1000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 528,
+          "depth": 4,
+          "fanout": 3,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 916,
+          "depth": 4,
+          "fanout": 3,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 205,
+          "depth": 4,
+          "fanout": 3,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 5902,
+          "depth": 4,
+          "fanout": 3,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 1,
+          "depth": 4,
+          "fanout": 3,
+          "gap_ms": 15000,
+          "overlap": true,
+          "sibling_overlap": true
+        },
+        {
+          "count": 67,
+          "depth": 4,
+          "fanout": 3,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 2534,
+          "depth": 4,
+          "fanout": 3,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 43,
+          "depth": 4,
+          "fanout": 3,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 1003,
+          "depth": 4,
+          "fanout": 3,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 46,
+          "depth": 4,
+          "fanout": 4,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 32,
+          "depth": 4,
+          "fanout": 4,
+          "gap_ms": 0,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 59,
+          "depth": 4,
+          "fanout": 4,
+          "gap_ms": 100,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 9,
+          "depth": 4,
+          "fanout": 4,
+          "gap_ms": 100,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 2,
+          "depth": 4,
+          "fanout": 4,
+          "gap_ms": 1000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 128,
+          "depth": 4,
+          "fanout": 4,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 245,
+          "depth": 4,
+          "fanout": 4,
+          "gap_ms": 5000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 92,
+          "depth": 4,
+          "fanout": 4,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 3233,
+          "depth": 4,
+          "fanout": 4,
+          "gap_ms": 15000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 54,
+          "depth": 4,
+          "fanout": 4,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 1345,
+          "depth": 4,
+          "fanout": 4,
+          "gap_ms": 60000,
+          "overlap": false,
+          "sibling_overlap": true
+        },
+        {
+          "count": 25,
+          "depth": 4,
+          "fanout": 4,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": false
+        },
+        {
+          "count": 321,
+          "depth": 4,
+          "fanout": 4,
+          "gap_ms": 300000,
+          "overlap": false,
+          "sibling_overlap": true
+        }
+      ],
+      "tools": 315958,
+      "users": 34
+    }
+  },
+  "url": "https://tracelab.cs.washington.edu/"
+}

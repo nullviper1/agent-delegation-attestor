@@ -1,0 +1,11 @@
+*
+!requirements.txt
+!pyproject.toml
+!README.md
+!LICENSE
+!attestor/
+!attestor/*.py
+!attestor/py.typed
+**/__pycache__/
+**/*.key
+**/*.db*

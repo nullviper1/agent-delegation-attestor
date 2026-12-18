@@ -1,0 +1,162 @@
+[
+  {
+    "family": "standard",
+    "expected_allow": true,
+    "action": "reschedule",
+    "depths": [2, 3, 4, 5],
+    "revocation": "none",
+    "reason": "An active dispatcher presents a complete, narrowing chain for an appointment within the shipment owner's mandate."
+  },
+  {
+    "family": "narrow_resources",
+    "expected_allow": true,
+    "action": "reschedule",
+    "depths": [2, 3, 4, 5],
+    "revocation": "none",
+    "reason": "Each transfer drops shipments and keeps the requested shipment. The appointment change remains in scope."
+  },
+  {
+    "family": "narrow_actions",
+    "expected_allow": true,
+    "action": "reschedule",
+    "depths": [2, 3, 4, 5],
+    "revocation": "none",
+    "reason": "The first delegate loses cancellation authority but retains rescheduling. Later transfers narrow the shipment set."
+  },
+  {
+    "family": "both_narrowed",
+    "expected_allow": true,
+    "action": "reschedule",
+    "depths": [2, 3, 4, 5],
+    "revocation": "none",
+    "reason": "The first delegate loses cancellation authority and at least one shipment. The requested reschedule survives every transfer."
+  },
+  {
+    "family": "shorter_expiry",
+    "expected_allow": true,
+    "action": "reschedule",
+    "depths": [2, 3, 4, 5],
+    "revocation": "none",
+    "reason": "A child shortens its validity while narrowing scope. All grants are still current when the change commits."
+  },
+  {
+    "family": "max_depth",
+    "expected_allow": true,
+    "action": "reschedule",
+    "depths": [5],
+    "revocation": "none",
+    "reason": "The fifth grant reaches the permitted depth exactly. Every transfer narrows authority and the final actor is current."
+  },
+  {
+    "family": "last_second",
+    "expected_allow": true,
+    "action": "reschedule",
+    "depths": [2, 3, 4, 5],
+    "revocation": "none",
+    "reason": "The appointment commits one second before the first applicable expiration. Every other condition holds."
+  },
+  {
+    "family": "sibling_revoked",
+    "expected_allow": true,
+    "action": "reschedule",
+    "depths": [2, 3, 4, 5],
+    "revocation": "none",
+    "reason": "A separate branch is revoked. The active branch and its ancestors still authorize the appointment change."
+  },
+  {
+    "family": "root_revoked",
+    "expected_allow": false,
+    "action": "reschedule",
+    "depths": [2, 3, 4, 5],
+    "revocation": "root",
+    "reason": "The grantor revokes the root after gateway approval. No descendant of that root may commit."
+  },
+  {
+    "family": "intermediate_revoked",
+    "expected_allow": false,
+    "action": "reschedule",
+    "depths": [3, 4, 5],
+    "revocation": "intermediate",
+    "reason": "An intermediate grant is withdrawn after gateway approval. The final grant depends on that ancestor."
+  },
+  {
+    "family": "role_withdrawn",
+    "expected_allow": false,
+    "action": "reschedule",
+    "depths": [2, 3, 4, 5],
+    "revocation": "none",
+    "reason": "The final actor loses its dispatch role after gateway approval. The signed grant cannot replace a current assignment."
+  },
+  {
+    "family": "key_withdrawn",
+    "expected_allow": false,
+    "action": "reschedule",
+    "depths": [2, 3, 4, 5],
+    "revocation": "none",
+    "reason": "The final actor's signing key is withdrawn after gateway approval. A signature from a retired key cannot authorize a write."
+  },
+  {
+    "family": "wrong_subject",
+    "expected_allow": false,
+    "action": "reschedule",
+    "depths": [2, 3, 4, 5],
+    "revocation": "none",
+    "reason": "The signed request and the terminal grant identify different actors. Only the final authorized actor may act."
+  },
+  {
+    "family": "wrong_audience",
+    "expected_allow": false,
+    "action": "reschedule",
+    "depths": [2, 3, 4, 5],
+    "revocation": "none",
+    "reason": "The signed authority is for another service. It does not authorize this appointment service."
+  },
+  {
+    "family": "add_resource",
+    "expected_allow": false,
+    "action": "reschedule",
+    "depths": [2, 3, 4, 5],
+    "revocation": "none",
+    "reason": "A child adds a shipment absent from its immediate parent's scope. Later narrowing cannot repair the invalid transfer."
+  },
+  {
+    "family": "add_action",
+    "expected_allow": false,
+    "action": "cancel",
+    "depths": [2, 3, 4, 5],
+    "revocation": "none",
+    "reason": "A child adds cancellation without corresponding authority from its parent. A cancellation must be refused."
+  },
+  {
+    "family": "expired_at_commit",
+    "expected_allow": false,
+    "action": "reschedule",
+    "depths": [2, 3, 4, 5],
+    "revocation": "none",
+    "reason": "The effective grant reaches its expiration at the commit check. Expiration is an exclusive upper bound."
+  },
+  {
+    "family": "wrong_resource",
+    "expected_allow": false,
+    "action": "reschedule",
+    "depths": [2, 3, 4, 5],
+    "revocation": "none",
+    "reason": "The presented grants are valid for other shipments. The requested shipment falls outside the final scope."
+  },
+  {
+    "family": "stale_ownership",
+    "expected_allow": false,
+    "action": "reschedule",
+    "depths": [2, 3, 4, 5],
+    "revocation": "none",
+    "reason": "The shipment's ownership changed after gateway approval. The old ownership record no longer authorizes a write."
+  },
+  {
+    "family": "missing_parent",
+    "expected_allow": false,
+    "action": "reschedule",
+    "depths": [3, 4, 5],
+    "revocation": "none",
+    "reason": "An intermediate grant is absent from the chain submitted at the resource boundary. Continuity cannot be established."
+  }
+]
