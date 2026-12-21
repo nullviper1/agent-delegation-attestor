@@ -90,4 +90,8 @@ Initialize only an empty volume. Record the public pin and generation. The servi
 
 Local verification covered 62 tests with 93.76% statement coverage, strict mypy, Ruff, Bandit, a pinned SARIF schema, service interruption and a pre-withdrawal snapshot restore. CI runs on pushes and pull requests. See [security and support](SECURITY.md) before any staging pilot.
 
-Code is under the [MIT license](LICENSE). The derived [workload aggregate](fixtures/trace_shapes.json) is adapted from SyFI Lab, University of Washington, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source, modifications and exclusions](docs/data.md).
+Code is under the [PolyForm Noncommercial license](LICENSE). The derived [workload aggregate](fixtures/trace_shapes.json) is adapted from SyFI Lab, University of Washington, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source, modifications and exclusions](docs/data.md).
+
+## Commercial use
+
+The code is free for personal, research, educational and other noncommercial use under the [PolyForm Noncommercial License 1.0.0](LICENSE). Using it inside a company, a paid product or a paid service needs a commercial licence: message [@nullviperad](https://x.com/nullviperad) on X. Earlier releases stay under MIT.

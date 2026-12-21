@@ -6,7 +6,7 @@ build-backend = "hatchling.build"
 name = "agent-delegation-attestor"
 version = "0.1.0"
 description = "Withdraw delegated authority at the dispatch transaction, with verifiable receipts"
-license = "MIT"
+license = "PolyForm-Noncommercial-1.0.0"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = ["pydantic==2.14.4", "cryptography==51.0.1", "httpx==0.29.0"]
